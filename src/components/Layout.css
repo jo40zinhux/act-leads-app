@@ -1,0 +1,78 @@
+/* Layout.css */
+.layout-root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-main);
+}
+
+.layout-header {
+    background-color: var(--bg-surface);
+    border-bottom: 1px solid var(--border-light);
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    box-shadow: var(--shadow-sm);
+}
+
+.layout-header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 4rem;
+    /* 64px */
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--primary);
+}
+
+.logo-icon {
+    width: 1.75rem;
+    height: 1.75rem;
+}
+
+.logo-text {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: var(--text-main);
+}
+
+.btn-logout {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+    font-weight: 500;
+}
+
+.btn-logout:hover {
+    background-color: var(--bg-subtle);
+    color: var(--error);
+}
+
+.logout-text {
+    display: none;
+}
+
+@media (min-width: 640px) {
+    .logout-text {
+        display: inline;
+    }
+}
+
+.layout-main {
+    flex: 1;
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+}
